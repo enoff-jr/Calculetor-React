@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import "./calculadora.css";
+import Input  from "./input";
 
 const MENSAJE_ERROR = "Error de sintaxis";
 
